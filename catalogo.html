@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Catálogo | Belleza Ancestral</title>
+
+    <link rel="stylesheet" href="catalogo.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="icon" href="logonuevo.jpg.png" type="image/jpeg">
+</head>
+
+<body>
+    <!--========================================
+                HEADER
+=========================================-->
+
+<header class="header">
+
+    <div class="container header-container">
+
+        <!-- Logo -->
+
+        <a href="index.html" class="logo">
+
+            <img src="logo (1).jpeg" alt="Belleza Ancestral">
+
+            <div class="logo-text">
+
+                <h2>Belleza</h2>
+
+                <span>Ancestral</span>
+
+            </div>
+
+        </a>
+
+        <!-- Menú -->
+
+        <nav class="navbar">
+
+            <ul>
+
+                <li><a href="index.html">Inicio</a></li>
+
+                <li><a href="catalogo.html" class="active">Catálogo</a></li>
+
+                <li><a href="#categorias">Categorías</a></li>
+
+                <li><a href="#contacto">Contacto</a></li>
+
+            </ul>
+
+        </nav>
+
+        <!-- Iconos -->
+
+        <div class="header-icons">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <i class="fa-regular fa-heart"></i>
+
+            <div class="cart-icon">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span id="cart-count">0</span>
+
+            </div>
+
+            <i class="fa-solid fa-bars menu-btn"></i>
+
+        </div>
+
+    </div>
+
+</header>
+<!--========================================
+            BANNER CATÁLOGO
+=========================================-->
+
+<section class="catalog-hero">
+
+    <div class="container catalog-hero-container">
+
+        <div class="catalog-content">
+
+            <span class="catalog-subtitle">
+                🌿 Productos 100% Naturales
+            </span>
+
+            <h1>
+                Catálogo Belleza Ancestral
+            </h1>
+
+            <p>
+                Descubre nuestra colección de jabones, champús, cremas, aceites y productos naturales para el cuidado personal y de tus mascotas.
+            </p>
+
+            <a href="#productos" class="btn btn-primary">
+                Ver Productos
+            </a>
+
+        </div>
+
+        <div class="catalog-image">
+
+            <img src="jabones.jpg.jpeg" alt="Catálogo Belleza Ancestral">
+
+        </div>
+
+    </div>
+
+</section>
+<!--========================================
+        BUSCADOR Y CATEGORÍAS
+=========================================-->
+
+<section class="catalog-tools">
+
+    <div class="container">
+
+        <!-- Buscador -->
+
+        <div class="search-box">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Buscar productos...">
+
+        </div>
+
+        <!-- Categorías -->
+
+        <div class="categories">
+
+            <button class="category-btn active">
+                🌿 Todos
+            </button>
+
+            <button class="category-btn">
+                🧼 Jabones
+            </button>
+
+            <button class="category-btn">
+                🧴 Champús
+            </button>
+
+            <button class="category-btn">
+                🧴 Cremas
+            </button>
+
+            <button class="category-btn">
+                🌸 Aceites
+            </button>
+
+            <button class="category-btn">
+                🐶 Mascotas
+            </button>
+
+            <button class="category-btn">
+                🎁 Packs
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+<!--========================================
+            PRODUCTOS
+=========================================-->
+
+<section class="catalog-products" id="productos">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span>Nuestros Productos</span>
+
+            <h2>Catálogo Completo</h2>
+
+            <p>
+                Encuentra productos naturales para el cuidado de tu piel, cabello y mascotas.
+            </p>
+
+        </div>
+
+        <div class="products-grid">
+
+            <!-- Producto 1 -->
+
+            <div class="product-card">
+
+                <span class="badge">Nuevo</span>
+
+                <img src="avena.jpg.png" alt="Jabón de Avena">
+
+                <h3>Jabón de Avena</h3>
+
+                <p>Ideal para pieles sensibles.</p>
+
+                <div class="product-footer">
+
+                    <span class="price">$18.000</span>
+
+                    <button class="buy-btn">Comprar</button>
+
+                </div>
+
+            </div>
+
+            <!-- Producto 2 -->
+
+            <div class="product-card">
+
+                <span class="badge">Popular</span>
+
+                <img src="producto1.jpg.png" alt="Champú de Romero">
+
+                <h3>Champú de Romero</h3>
+
+                <p>Fortalece el cabello de forma natural.</p>
+
+               <div class="product-footer">
+
+    <div class="price-box">
+
+        <span class="price">$28.000</span>
+
+    </div>
+
+    <button class="buy-btn">
+
+        <i class="fa-solid fa-cart-shopping"></i>
+
+        <span>Comprar</span>
+
+    </button>
+
+</div>
+
+            </div>
+
+            <!-- Producto 3 -->
+
+            <div class="product-card">
+
+                <span class="badge">Natural</span>
+
+                <img src="crema.jpg.jpeg" alt="Crema de Caléndula">
+
+                <h3>Crema de Caléndula</h3>
+
+                <p>Hidratación profunda y reparación.</p>
+
+               
+
+                <div class="product-footer">
+
+                    <span class="price">$35.000</span>
+
+                    <button class="buy-btn">Comprar</button>
+
+                </div>
+
+
+            </div>
+
+            <!-- Producto 4 -->
+
+            <div class="product-card">
+
+                <span class="badge">100%</span>
+
+                <img src="aceiter2.jpg.png" alt="Aceite de Lavanda">
+
+                <h3>Aceite de Lavanda</h3>
+
+                <p>Relajación y cuidado corporal.</p>
+
+                <div class="product-footer">
+
+                    <span class="price">$35.000</span>
+
+                    <button class="buy-btn">Comprar</button>
+
+                </div>
+
+            </div>
+
+            <!-- Producto 5 -->
+
+            <div class="product-card">
+
+                <span class="badge">-20%</span>
+
+                <img src="pack.jpg.jpeg" alt="Pack Belleza Ancestral">
+
+                <h3>Pack Belleza Ancestral</h3>
+
+                <p>Jabón + Champú + Crema Natural.</p>
+
+                <div class="product-footer">
+
+                    <div class="price-box">
+
+                        <span class="old-price">$78.000</span>
+
+                        <span class="price">$62.400</span>
+
+                    </div>
+
+                    <button class="buy-btn">Comprar</button>
+
+                </div>
+
+            </div>
+
+            <!-- Producto 6 -->
+
+            <div class="product-card">
+
+                <span class="badge">-15%</span>
+
+                <img src="animales.jpg.jpeg" alt="Pack Natural para Perros">
+
+                <h3>Pack Natural para Perros</h3>
+
+                <p>2 Jabones Naturales + 1 aceite Natural para el cuidado del pelaje .</p>
+
+                <div class="product-footer">
+
+                    <div class="price-box">
+
+                        <span class="old-price">$85.000</span>
+
+                        <span class="price">$72.250</span>
+
+                    </div>
+
+                    <button class="buy-btn">Comprar</button>
+
+                </div>
+
+            </div>
+<!-- Producto 7 -->
+
+<div class="product-card">
+
+    <span class="badge">Nuevo</span>
+
+    <img src="carbon.jpg.jpeg" alt="Jabón de Carbón Activado">
+
+    <h3>Jabón de Carbón Activado</h3>
+
+    <p>Limpieza profunda y control de grasa para el rostro.</p>
+
+    <div class="product-footer">
+
+        <span class="price">$22.000</span>
+
+        <button class="buy-btn">Comprar</button>
+
+    </div>
+
+</div>
+
+<!-- Producto 8 -->
+
+<div class="product-card">
+
+    <span class="badge">Natural</span>
+
+    <img src="img/productos/shampoo-coco.png" alt="Pack Cuidado Intensivo">
+
+    <h3>Champú de Coco</h3>
+
+    <p>Nutre e hidrata el cabello dejándolo suave y brillante.</p>
+
+    <div class="product-footer">
+
+        <span class="price">$30.000</span>
+
+        <button class="buy-btn">Comprar</button>
+
+    </div>
+
+</div>
+
+<!-- Producto 9 -->
+
+<div class="product-card">
+
+    <span class="badge">Popular</span>
+
+    <img src="img/productos/crema-aloe.png" alt="Crema de Aloe Vera">
+
+    <h3>Crema de Aloe Vera</h3>
+
+    <p>Calma, hidrata y regenera la piel naturalmente.</p>
+
+    <div class="product-footer">
+
+        <span class="price">$34.000</span>
+
+        <button class="buy-btn">Comprar</button>
+
+    </div>
+
+</div>
+
+<!-- Producto 10 -->
+
+<div class="product-card">
+
+    <span class="badge">100%</span>
+
+    <img src="img/productos/aceite-romero.png" alt="Aceite de Romero">
+
+    <h3>Aceite de Romero</h3>
+
+    <p>Ideal para fortalecer el cabello y estimular su crecimiento.</p>
+
+    <div class="product-footer">
+
+        <span class="price">$38.000</span>
+
+        <button class="buy-btn">Comprar</button>
+
+    </div>
+
+</div>
+
+<!-- Producto 11 -->
+
+<div class="product-card">
+
+    <span class="badge">-10%</span>
+
+    <img src="facial.jpg.png" alt="Pack Facial">
+
+    <h3>Pack Facial Natural</h3>
+
+    <p>Jabón + Crema + Aceite para una rutina completa.</p>
+
+    <div class="product-footer">
+
+        <div class="price-box">
+
+            <span class="old-price">$70.000</span>
+
+            <span class="price">$63.000</span>
+
+        </div>
+
+        <button class="buy-btn">Comprar</button>
+
+    </div>
+
+</div>
+
+<!-- Producto 12 -->
+
+<div class="product-card">
+
+    <span class="badge">Oferta</span>
+
+    <img src="cabeloo.jpg.jpeg" alt="Pack Capilar">
+
+    <h3>Pack Capilar Natural</h3>
+
+    <p>Champú + Aceite de Romero para fortalecer el cabello.</p>
+
+    <div class="product-footer">
+
+        <div class="price-box">
+
+            <span class="old-price">$68.000</span>
+
+            <span class="price">$58.000</span>
+
+        </div>
+
+        <button class="buy-btn">Comprar</button>
+
+    </div>
+
+</div>
+        </div>
+
+    </div>
+
+</section>
+<!--========================================
+            BENEFICIOS
+=========================================-->
+
+<section class="benefits">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span>¿Por qué elegirnos?</span>
+
+            <h2>Beneficios de Belleza Ancestral</h2>
+
+            <p>
+                Productos elaborados con ingredientes naturales, pensados para cuidar tu bienestar y el de tu familia.
+            </p>
+
+        </div>
+
+        <div class="benefits-container">
+
+            <!-- Beneficio 1 -->
+
+            <div class="benefit-card">
+
+                <i class="fa-solid fa-leaf"></i>
+
+                <h3>100% Natural</h3>
+
+                <p>
+                    Elaborados con ingredientes naturales de alta calidad.
+                </p>
+
+            </div>
+
+            <!-- Beneficio 2 -->
+
+            <div class="benefit-card">
+
+                <i class="fa-solid fa-truck-fast"></i>
+
+                <h3>Envíos Rápidos</h3>
+
+                <p>
+                    Enviamos tus productos de forma segura a todo el país.
+                </p>
+
+            </div>
+
+            <!-- Beneficio 3 -->
+
+            <div class="benefit-card">
+
+                <i class="fa-solid fa-shield-heart"></i>
+
+                <h3>Calidad Garantizada</h3>
+
+                <p>
+                    Cada producto pasa por un proceso de calidad antes de llegar a tus manos.
+                </p>
+
+            </div>
+
+            <!-- Beneficio 4 -->
+
+            <div class="benefit-card">
+
+                <i class="fa-solid fa-paw"></i>
+
+                <h3>Línea para Mascotas</h3>
+
+                <p>
+                    También contamos con productos naturales para perros pequeños y grandes.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!--========================================
+        PROMOCIONES ESPECIALES
+=========================================-->
+
+<section class="promotions">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span>Ofertas Exclusivas</span>
+
+            <h2>Promociones Especiales</h2>
+
+            <p>
+                Aprovecha nuestros descuentos por tiempo limitado.
+            </p>
+
+        </div>
+
+        <div class="promotions-container">
+
+            <!-- Promoción 1 -->
+
+            <div class="promo-card">
+
+                <span class="promo-discount">-20%</span>
+
+                <h3>Pack Belleza Ancestral</h3>
+
+                <p>
+                    Jabón + Champú + Crema Natural.
+                </p>
+
+                <div class="promo-price">
+
+                    <span class="old-price">$78.000</span>
+
+                    <span class="price">$62.400</span>
+
+                </div>
+
+                <button class="buy-btn">
+                    Comprar Ahora
+                </button>
+
+            </div>
+
+            <!-- Promoción 2 -->
+
+            <div class="promo-card">
+
+                <span class="promo-discount">-15%</span>
+
+                <h3>Pack Natural para Perros</h3>
+
+                <p>
+                    Champú + Jabón + Bálsamo para patas.
+                </p>
+
+                <div class="promo-price">
+
+                    <span class="old-price">$85.000</span>
+
+                    <span class="price">$72.250</span>
+
+                </div>
+
+                <button class="buy-btn">
+                    Comprar Ahora
+                </button>
+
+            </div>
+
+            <!-- Promoción 3 -->
+
+            <div class="promo-card">
+
+                <span class="promo-discount">2x1</span>
+
+                <h3>Jabones Artesanales</h3>
+
+                <p>
+                    Compra uno y lleva el segundo con descuento especial.
+                </p>
+
+                <button class="buy-btn">
+                    Ver Oferta
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!--========================================
+                FOOTER
+=========================================-->
+
+<footer class="footer" id="contacto">
+
+    <div class="container footer-container">
+
+        <!-- Información -->
+
+        <div class="footer-box">
+
+            <h2>Belleza Ancestral</h2>
+
+            <p>
+                Productos naturales para el cuidado de la piel, el cabello y tus mascotas.
+                Elaborados con ingredientes de alta calidad.
+            </p>
+
+        </div>
+
+        <!-- Enlaces -->
+
+        <div class="footer-box">
+
+            <h3>Enlaces</h3>
+
+            <ul>
+
+                <li><a href="index.html">Inicio</a></li>
+
+                <li><a href="catalogo.html">Catálogo</a></li>
+
+                <li><a href="#productos">Productos</a></li>
+
+                <li><a href="#contacto">Contacto</a></li>
+
+            </ul>
+
+        </div>
+
+        <!-- Contacto -->
+
+        <div class="footer-box">
+
+            <h3>Contáctanos</h3>
+
+            <p><i class="fa-solid fa-phone"></i> +57 300 000 0000</p>
+
+            <p><i class="fa-solid fa-envelope"></i> contacto@bellezaancestral.com</p>
+
+            <p><i class="fa-solid fa-location-dot"></i> Colombia</p>
+
+        </div>
+
+        <!-- Redes Sociales -->
+
+        <div class="footer-box">
+
+            <h3>Síguenos</h3>
+
+            <div class="social-icons">
+
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+
+                <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+
+                <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 <strong>Belleza Ancestral</strong> | Todos los derechos reservados.
+        </p>
+
+    </div>
+
+</footer>
+<!--========================================
+        BOTÓN WHATSAPP
+=========================================-->
+
+<a href="https://api.whatsapp.com/send?phone=573003535984&text=Hola,%20quiero%20información%20sobre%20los%20productos%20de%20Belleza%20Ancestral." class="whatsapp-btn" target="_blank">
+
+    <i class="fa-brands fa-whatsapp"></i>
+
+</a>
+
+<!--========================================
+        BOTÓN VOLVER ARRIBA
+=========================================-->
+
+<button id="scrollTopBtn" class="scroll-top">
+
+    <i class="fa-solid fa-arrow-up"></i>
+
+</button>
+<!--========================================
+            JAVASCRIPT
+=========================================-->
+
+<script src="catalogo.js"></script>
+
+</body>
+
+</html>
